@@ -465,21 +465,6 @@
 
 /* @tdr-export layer: brand mode:lead */
 
-:root, [data-tdr-export-mode="lead"] {
-  --tdr-brand-100: var(--tdr-green-100);
-  --tdr-brand-200: var(--tdr-green-200);
-  --tdr-brand-300: var(--tdr-green-300);
-  --tdr-brand-400: var(--tdr-green-400);
-  --tdr-brand-50: var(--tdr-green-50);
-  --tdr-brand-500: var(--tdr-green-500);
-  --tdr-brand-600: var(--tdr-green-600);
-  --tdr-brand-700: var(--tdr-green-700);
-  --tdr-brand-800: var(--tdr-green-800);
-  --tdr-brand-900: var(--tdr-green-900);
-}
-
-/* @tdr-export layer: brand mode:lead */
-
 [data-tdr-export-mode="lead"] {
   --tdr-brand-100: var(--tdr-green-100);
   --tdr-brand-200: var(--tdr-green-200);

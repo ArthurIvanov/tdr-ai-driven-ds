@@ -1,0 +1,9 @@
+---
+description: Typography tokens — see agents/typography-agent-rules.md (SoT)
+alwaysApply: false
+globs: packages/components/**,apps/docs/review/**
+---
+
+# Typography agent rules
+
+Source of truth: [`agents/typography-agent-rules.md`](../../agents/typography-agent-rules.md). Apply on component / Figma → code work.

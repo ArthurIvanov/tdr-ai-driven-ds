@@ -1,12 +1,22 @@
 # @tdr/components
 
-Product UI components (composition + CSS Modules + foundation tokens).
+Product UI components for TDR.
 
-## Public contract
+## Usage
 
-- Depends on `@tdr/foundation`, `@tdr/icons`, `@tdr/utils`
-- No hard-coded colors/spacing — use semantic tokens
-- Accessibility baseline (roles, keyboard, focus) for interactive components
-- Headless/a11y behavior lives here for now (no separate primitives package)
+```ts
+import { Button } from '@tdr/components';
+import '@tdr/components/style.css'; // Button CSS Module emit
+import '@tdr/foundation/styles.css';
+```
 
-Owner role: **Design System Engineer** (+ Product Designer, Accessibility Specialist).
+
+Install theme axes on `<html>` / `ThemeProvider` (see `@tdr/foundation`).
+
+## Components
+
+| Component | Status |
+|-----------|--------|
+| `Button` | v1 — Figma `112334:139` |
+
+Owner role: **Design System Engineer**.

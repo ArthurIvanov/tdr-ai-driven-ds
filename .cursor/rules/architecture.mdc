@@ -1,13 +1,8 @@
 ---
-description: Package layering and dependency rules for TDR DS
+description: Architecture — see agents/architecture.md (SoT)
 alwaysApply: true
 ---
 
 # Architecture
 
-- Packages: `@tdr/utils` → `@tdr/foundation` / `@tdr/icons` → `@tdr/components`.
-- No circular dependencies. Foundation must not import components.
-- Styles: CSS custom properties (foundation) + CSS Modules (components). No CSS-in-JS default.
-- Multi-brand = theme CSS overrides, not component forks.
-- Figma is source of truth; see `docs/architecture.md`.
-- Strong boundary or public API changes → Product Owner gate (`docs/governance.md`).
+Source of truth: [`agents/architecture.md`](../../agents/architecture.md). Follow that file.

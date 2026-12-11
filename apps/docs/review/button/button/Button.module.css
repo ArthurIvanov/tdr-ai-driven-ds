@@ -1,0 +1,256 @@
+/**
+ * Button — CSS custom-property recipe.
+ *
+ * Approach (Take: Chakra/ADS token recipes; Adapt: CSS Modules):
+ * - One structural class `.root` (+ `.slot` / `.label` / `.spinner`).
+ * - Variants via `data-appearance` / `data-size` that only set `--tdr-button-*` vars.
+ * - Shared interaction rules remapped `--tdr-button-bg` / `--tdr-button-fg` (no per-variant :hover nests).
+ */
+
+.root {
+  /* ——— live paint (always read these) ——— */
+  --tdr-button-bg: var(--tdr-button-bg-enabled);
+  --tdr-button-fg: var(--tdr-button-fg-enabled);
+  --tdr-button-br: var(--tdr-button-br-enabled);
+
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  margin: 0;
+  border-style: solid;
+  border-width: var(--tdr-1);
+  border-color: var(--tdr-button-br);
+  gap: var(--tdr-component-close);
+  font-family: var(--tdr-button-font-family);
+  font-size: var(--tdr-button-font-size);
+  font-weight: var(--tdr-fontWeight-medium);
+  line-height: var(--tdr-button-line-height);
+  text-align: center;
+  text-decoration: none;
+  white-space: normal;
+  cursor: pointer;
+  color: var(--tdr-button-fg);
+  background-color: var(--tdr-button-bg);
+  border-radius: var(--tdr-button-radius);
+  padding-inline: var(--tdr-button-px);
+  min-height: var(--tdr-button-min-h);
+  min-width: var(--tdr-button-min-w);
+  transition:
+    background-color 120ms ease,
+    border-color 120ms ease,
+    color 120ms ease,
+    box-shadow 120ms ease;
+}
+
+.root:focus {
+  outline: none;
+}
+
+.root:focus-visible {
+  box-shadow: 0 0 0 var(--tdr-2) var(--tdr-focus-ring);
+}
+
+/* ——— shared interaction (reads recipe vars) ——— */
+
+.root:hover:not(:disabled):not([aria-disabled='true']):not([data-loading='true']) {
+  --tdr-button-bg: var(--tdr-button-bg-hover);
+}
+
+.root:active:not(:disabled):not([aria-disabled='true']):not([data-loading='true']) {
+  --tdr-button-bg: var(--tdr-button-bg-active);
+}
+
+.root:disabled,
+.root[aria-disabled='true'],
+.root[data-loading='true'] {
+  cursor: not-allowed;
+  --tdr-button-bg: var(--tdr-bg-disabled);
+  --tdr-button-fg: var(--tdr-fg-disabled);
+  --tdr-button-br: transparent;
+}
+
+.root[aria-disabled='true']:not(:disabled) {
+  pointer-events: none;
+}
+
+.root[data-loading='true'] .slot,
+.root[data-loading='true'] .label {
+  opacity: 0;
+}
+
+/* ——— size recipes (vars only) ——— */
+
+.root[data-size='small'] {
+  --tdr-button-min-h: var(--tdr-height-xSmall);
+  --tdr-button-min-w: var(--tdr-64);
+  --tdr-button-px: var(--tdr-paddings-sm);
+  --tdr-button-radius: var(--tdr-s);
+  --tdr-button-icon: var(--tdr-16);
+  --tdr-button-font-family: var(--tdr-fontFamily-component);
+  --tdr-button-font-size: var(--tdr-fontSize-component-extraSmall);
+  --tdr-button-line-height: var(--tdr-lineHeight-extraSmall);
+}
+
+.root[data-size='base'] {
+  --tdr-button-min-h: var(--tdr-height-small);
+  --tdr-button-min-w: var(--tdr-80);
+  --tdr-button-px: var(--tdr-paddings-lg);
+  --tdr-button-radius: var(--tdr-m);
+  --tdr-button-icon: var(--tdr-20);
+  --tdr-button-font-family: var(--tdr-fontFamily-text);
+  --tdr-button-font-size: var(--tdr-fontSize-text-small);
+  --tdr-button-line-height: var(--tdr-lineHeight-small);
+}
+
+.root[data-size='large'] {
+  --tdr-button-min-h: var(--tdr-height-base);
+  --tdr-button-min-w: var(--tdr-80);
+  --tdr-button-px: var(--tdr-paddings-xl);
+  --tdr-button-radius: var(--tdr-m);
+  --tdr-button-icon: var(--tdr-20);
+  --tdr-button-font-family: var(--tdr-fontFamily-component);
+  --tdr-button-font-size: var(--tdr-fontSize-component-small);
+  --tdr-button-line-height: var(--tdr-lineHeight-small);
+}
+
+.root[data-size='extraLarge'] {
+  --tdr-button-min-h: var(--tdr-height-large);
+  --tdr-button-min-w: var(--tdr-80);
+  --tdr-button-px: var(--tdr-paddings-xl);
+  --tdr-button-radius: var(--tdr-m);
+  --tdr-button-icon: var(--tdr-24);
+  --tdr-button-font-family: var(--tdr-fontFamily-text);
+  --tdr-button-font-size: var(--tdr-fontSize-text-base);
+  --tdr-button-line-height: var(--tdr-lineHeight-base);
+}
+
+/* ——— appearance recipes (vars only) ——— */
+
+.root[data-appearance='primary'] {
+  --tdr-button-bg-enabled: var(--tdr-bg-lead-loud-enabled);
+  --tdr-button-bg-hover: var(--tdr-bg-lead-loud-hover);
+  --tdr-button-bg-active: var(--tdr-bg-lead-loud-active);
+  --tdr-button-fg-enabled: var(--tdr-fg-inverted);
+  --tdr-button-br-enabled: transparent;
+}
+
+.root[data-appearance='accent'] {
+  --tdr-button-bg-enabled: var(--tdr-bg-grey-loud-enabled);
+  --tdr-button-bg-hover: var(--tdr-bg-grey-loud-hover);
+  --tdr-button-bg-active: var(--tdr-bg-grey-loud-active);
+  --tdr-button-fg-enabled: var(--tdr-fg-inverted);
+  --tdr-button-br-enabled: transparent;
+}
+
+.root[data-appearance='secondary'] {
+  --tdr-button-bg-enabled: var(--tdr-bg-calm);
+  --tdr-button-bg-hover: var(--tdr-bg-grey-calm-hover);
+  --tdr-button-bg-active: var(--tdr-bg-grey-calm-active);
+  --tdr-button-fg-enabled: var(--tdr-fg-main);
+  --tdr-button-br-enabled: var(--tdr-br-grey-calm-enabled);
+}
+
+.root[data-appearance='tertiary'] {
+  --tdr-button-bg-enabled: transparent;
+  --tdr-button-bg-hover: var(--tdr-bg-grey-calm-hover);
+  --tdr-button-bg-active: var(--tdr-bg-grey-calm-active);
+  --tdr-button-fg-enabled: var(--tdr-fg-main);
+  --tdr-button-br-enabled: transparent;
+}
+
+.root[data-appearance='danger'] {
+  --tdr-button-bg-enabled: var(--tdr-bg-critical-loud-enabled);
+  --tdr-button-bg-hover: var(--tdr-bg-critical-loud-hover);
+  --tdr-button-bg-active: var(--tdr-bg-critical-loud-active);
+  --tdr-button-fg-enabled: var(--tdr-fg-inverted);
+  --tdr-button-br-enabled: transparent;
+}
+
+/* ——— structure ——— */
+
+.label {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.slot {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: var(--tdr-button-icon);
+  height: var(--tdr-button-icon);
+  color: inherit;
+}
+
+.slot > svg,
+.slot > * {
+  width: 100%;
+  height: 100%;
+}
+
+.spinner {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  width: var(--tdr-16);
+  height: var(--tdr-16);
+  color: var(--tdr-fg-grey-loud-enabled);
+  animation: tdr-button-spin 0.8s linear infinite;
+}
+
+.spinner svg {
+  width: 100%;
+  height: 100%;
+}
+
+@keyframes tdr-button-spin {
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .root {
+    transition: none;
+  }
+
+  .spinner {
+    animation: none;
+  }
+}
+
+@media (prefers-contrast: more) {
+  .root:focus-visible {
+    box-shadow:
+      0 0 0 var(--tdr-2) var(--tdr-focus-ring),
+      0 0 0 var(--tdr-4) var(--tdr-fg-main);
+  }
+}
+
+@media (forced-colors: active) {
+  .root {
+    border: var(--tdr-1) solid ButtonText;
+    forced-color-adjust: none;
+  }
+
+  .root:focus-visible {
+    outline: var(--tdr-2) solid Highlight;
+    outline-offset: var(--tdr-2);
+    box-shadow: none;
+  }
+
+  .root:disabled,
+  .root[aria-disabled='true'] {
+    border-color: GrayText;
+    color: GrayText;
+  }
+}

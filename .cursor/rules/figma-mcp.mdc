@@ -1,13 +1,8 @@
 ---
-description: Figma as source of truth and MCP design-to-code workflow
+description: Figma MCP — see agents/figma-mcp.md (SoT)
 alwaysApply: true
 ---
 
 # Figma MCP / Design-driven
 
-- **Figma is the source of truth** for visuals, tokens, and component intent.
-- Do not invent tokens, spacing, or UI that contradicts the design file.
-- Prefer Figma MCP tools to read nodes, variables, and screenshots before coding.
-- Map Figma variables → `@tdr/foundation` CSS custom properties; document renames.
-- Gaps or ambiguities → handoff to **Product Designer**, do not silently guess.
-- Design-to-code changes that break public contracts still need **Product Owner** approval.
+Source of truth: [`agents/figma-mcp.md`](../../agents/figma-mcp.md). Also `docs/mcp-workflow.md`. Follow those files.

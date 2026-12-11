@@ -1,14 +1,9 @@
 ---
-description: Component props and public API conventions
+description: Props — see agents/props.md (SoT)
 alwaysApply: false
 globs: packages/components/**/*.{ts,tsx}
 ---
 
 # Props
 
-- Predictable naming for humans and AI agents; avoid clever aliases.
-- Support `forwardRef`; document polymorphic `as` only when required.
-- Prefer controlled/uncontrolled patterns consistent with React norms.
-- Variants via explicit props (or a single `variant`) — map to tokens, not one-off CSS.
-- Do not expose raw style escape hatches that bypass the token system without strong reason.
-- Breaking prop changes → **Product Owner** gate.
+Source of truth: [`agents/props.md`](../../agents/props.md). Follow that file and `docs/api-matrix.md`.

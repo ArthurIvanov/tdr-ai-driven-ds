@@ -1,0 +1,4 @@
+/**
+ * Default radius scale (--tdr-xs … --tdr-full) lives in tokens/defaults.css.
+ * Opt-in pack: radius-relaxed.css via [data-tdr-radius="relaxed"].
+ */

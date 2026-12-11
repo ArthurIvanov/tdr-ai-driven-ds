@@ -1,0 +1,62 @@
+<!doctype html>
+<html
+  lang="ru"
+  data-tdr-color-mode="light"
+  data-tdr-brand="lead"
+  data-tdr-radius="relaxed"
+  data-tdr-spacing="large"
+>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TDR tokens — HTML static (A1)</title>
+    <link
+      rel="stylesheet"
+      href="../../../packages/foundation/src/styles.css"
+    />
+    <style>
+      body {
+        margin: 0;
+        font-family: var(--tdr-fontFamily-text, system-ui);
+        font-size: var(--tdr-fontSize-text-base, 1rem);
+        line-height: var(--tdr-lineHeight-text-base, 1.5);
+        color: var(--tdr-fg-main);
+        background: var(--tdr-bg-neutral-global-calm);
+        padding: var(--tdr-layout-section);
+      }
+      .card {
+        background: var(--tdr-bg-calm);
+        border: 1px solid var(--tdr-br-grey-calm-enabled);
+        border-radius: var(--tdr-m);
+        padding: var(--tdr-layout-grouped);
+        max-width: 40rem;
+      }
+      .swatch {
+        display: inline-block;
+        width: 3rem;
+        height: 3rem;
+        border-radius: var(--tdr-m);
+        background: var(--tdr-bg-lead-loud-enabled);
+        margin-block: var(--tdr-layout-related);
+      }
+      code {
+        font-family: var(--tdr-fontFamily-monospace, monospace);
+        font-size: var(--tdr-fontSize-text-small, 0.875rem);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1 class="tdr-text-heading-h3">HTML static theme (A1)</h1>
+      <p class="tdr-text-text-base-regular">
+        Theme via attributes on <code>&lt;html&gt;</code>: brand=lead,
+        radius=relaxed, spacing=large, colorMode=light.
+      </p>
+      <div class="swatch" aria-hidden="true"></div>
+      <p class="tdr-text-text-small-regular">
+        Lead loud swatch uses <code>--tdr-bg-lead-loud-enabled</code> → brand
+        green.
+      </p>
+    </div>
+  </body>
+</html>

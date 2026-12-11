@@ -4,32 +4,53 @@
   "description": "Design tokens and brand themes for the TDR design system",
   "type": "module",
   "sideEffects": [
-    "**/*.css"
+    "**/*.css",
+    "./src/tdr-theme-boot.js",
+    "./dist/tdr-theme-boot.js"
   ],
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
     },
-    "./tokens.css": "./src/tokens/tokens.css",
-    "./themes/*.css": "./src/themes/*.css"
+    "./styles.css": "./src/styles.css",
+    "./tokens.css": "./src/styles.css",
+    "./tokens/*.css": "./src/tokens/*.css",
+    "./themes/*.css": "./src/themes/*.css",
+    "./tdr-theme-boot.js": "./src/tdr-theme-boot.js"
   },
   "files": [
     "dist",
     "src/tokens",
-    "src/themes"
+    "src/themes",
+    "src/styles.css",
+    "src/tdr-theme-boot.js",
+    "raw/figma-tokens.css",
+    "raw/normalize-report.md"
   ],
   "scripts": {
-    "build": "tsc -p tsconfig.json",
+    "build": "tsc -p tsconfig.json && node ./scripts/copy-boot.mjs",
     "typecheck": "tsc -p tsconfig.json --noEmit",
+    "tokens:normalize": "node ./scripts/normalize-figma-css.mjs",
+    "tokens:check": "node ./scripts/normalize-figma-css.mjs && git diff --exit-code -- src/tokens src/themes src/styles.css raw/normalize-report.md",
     "clean": "rm -rf dist",
     "lint": "echo \"lint stub\""
+  },
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
   },
   "dependencies": {
     "@tdr/utils": "workspace:*"
   },
   "devDependencies": {
     "@tdr/tsconfig": "workspace:*",
+    "@types/react": "^19.0.2",
+    "react": "^19.0.0",
     "typescript": "^5.7.2"
   }
 }

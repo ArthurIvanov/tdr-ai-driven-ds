@@ -1,0 +1,9 @@
+---
+description: Spacing tokens — see agents/spacing-agent-rules.md (SoT)
+alwaysApply: false
+globs: packages/components/**,apps/docs/review/**
+---
+
+# Spacing agent rules
+
+Source of truth: [`agents/spacing-agent-rules.md`](../../agents/spacing-agent-rules.md). Apply on component / Figma → code work.

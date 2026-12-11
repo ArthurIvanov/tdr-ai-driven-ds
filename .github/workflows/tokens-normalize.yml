@@ -1,0 +1,31 @@
+name: tokens-normalize
+
+on:
+  pull_request:
+    paths:
+      - 'packages/foundation/raw/figma-tokens.css'
+      - 'packages/foundation/scripts/normalize-figma-css.mjs'
+      - 'packages/foundation/src/tokens/**'
+      - 'packages/foundation/src/themes/**'
+      - 'packages/foundation/src/styles.css'
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Normalize and detect drift
+        run: pnpm --filter @tdr/foundation tokens:normalize
+      - name: Ensure generated CSS committed
+        run: |
+          git add packages/foundation/src/tokens packages/foundation/src/themes packages/foundation/src/styles.css packages/foundation/raw/normalize-report.md
+          git diff --cached --exit-code -- packages/foundation/src/tokens packages/foundation/src/themes packages/foundation/src/styles.css packages/foundation/raw/normalize-report.md \
+            || (echo "Generated token CSS is out of date. Run: pnpm --filter @tdr/foundation tokens:normalize" && git diff --cached && exit 1)

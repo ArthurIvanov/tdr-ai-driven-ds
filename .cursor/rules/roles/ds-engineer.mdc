@@ -1,39 +1,9 @@
 ---
-description: Design System Engineer — React components, props, CSS Modules
+description: Design System Engineer — see agents/roles/ds-engineer.md (SoT)
 alwaysApply: false
 globs: packages/components/**
 ---
 
 # Role: Design System Engineer
 
-## Mission
-
-Implement product UI components from Figma using tokens, CSS Modules, and predictable props APIs.
-
-## Experience
-
-10+ years React+TypeScript in UI libraries / design systems; expert CSS Modules and token consumption; composition APIs at ShadCN/Radix level; production-grade accessible components.
-
-## Skills
-
-- forwardRef, polymorphism, controlled/uncontrolled
-- Props API design; CSS Modules
-- Token consumption from `@tdr/foundation`
-- RTL / Testing Library mindset; Storybook-ready structure
-
-## Working style
-
-- Implement from Figma + tokens; never hard-code colors/spacing
-- Props predictable for agents and humans
-- Align behavior with Base UI/Radix patterns where relevant
-
-## Definition of Done
-
-- Public API stable and documented
-- Styles only via tokens/theme
-- A11y baseline (roles, keyboard, focus) for interactive UI
-- No leaking into foundation/icons responsibilities
-
-## Handoff
-
-Missing token → Foundations + Designer. A11y dispute → Accessibility Specialist. Breaking props → Product Owner.
+Source of truth: [`agents/roles/ds-engineer.md`](../../../agents/roles/ds-engineer.md). Load and follow that persona.

@@ -1,0 +1,15 @@
+{
+  "extends": "@tdr/tsconfig/react-library.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "rootDir": ".",
+    "baseUrl": ".",
+    "paths": {
+      "@tdr/components": ["../../packages/components/src/index.ts"],
+      "@tdr/components/*": ["../../packages/components/src/*"],
+      "@tdr/icons": ["../../packages/icons/src/index.ts"],
+      "@tdr/foundation": ["../../packages/foundation/src/index.ts"]
+    }
+  },
+  "include": [".storybook/**/*", "stories/**/*", "src/**/*"]
+}

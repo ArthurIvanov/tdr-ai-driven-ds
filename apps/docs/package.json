@@ -2,12 +2,33 @@
   "name": "@tdr/docs",
   "version": "0.0.0",
   "private": true,
-  "description": "Docs / Storybook app stub for the TDR design system",
+  "description": "Storybook docs for the TDR design system",
+  "type": "module",
   "scripts": {
-    "dev": "echo \"Storybook/docs app — coming later\"",
-    "build": "echo \"docs build stub\"",
-    "typecheck": "echo \"docs typecheck stub\"",
+    "dev": "storybook dev -p 6006",
+    "build": "storybook build -o storybook-static",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
     "lint": "echo \"lint stub\"",
-    "clean": "echo \"clean stub\""
+    "clean": "rm -rf storybook-static node_modules/.cache"
+  },
+  "dependencies": {
+    "@tdr/components": "workspace:*",
+    "@tdr/foundation": "workspace:*",
+    "@tdr/icons": "workspace:*",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@storybook/addon-a11y": "^8.4.7",
+    "@storybook/addon-essentials": "^8.4.7",
+    "@storybook/addon-interactions": "^8.4.7",
+    "@storybook/react": "^8.4.7",
+    "@storybook/react-vite": "^8.4.7",
+    "@tdr/tsconfig": "workspace:*",
+    "@types/react": "^19.0.2",
+    "@types/react-dom": "^19.0.2",
+    "storybook": "^8.4.7",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3"
   }
 }

@@ -1,0 +1,5 @@
+/**
+ * Default brand = blue ramp already set in tokens/defaults.css (--tdr-brand-*).
+ * Opt-in packs: brand-lead.css, brand-internal.css via [data-tdr-brand].
+ * This file documents the default axis; no overrides required.
+ */

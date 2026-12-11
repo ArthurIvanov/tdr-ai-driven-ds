@@ -1,0 +1,13 @@
+---
+description: Universal agent entry — AGENTS.md + agents/ (SoT for all tools)
+alwaysApply: true
+---
+
+# Agents bootstrap
+
+For every session, follow root [`AGENTS.md`](../../AGENTS.md). Canonical rules and roles live in [`agents/`](../../agents/). `.cursor/rules` files are adapters only.
+
+**Mandatory on every new task:**
+1. Pick a primary role from the AGENTS.md matrix → load `agents/roles/<role>.md`; state the role in the reply.
+2. When the task touches UI, APIs, tokens, or components — consult `docs/comparisons/open-design-systems.md` (Atlassian / Base UI / ShadCN / Chakra / Ant Design): Take / Skip / Adapt, never copy APIs 1:1.
+3. When building or changing a component — apply `agents/a11y-development.md` (P0), `agents/typography-agent-rules.md`, `agents/spacing-agent-rules.md`.

@@ -8,3 +8,5 @@ coverage
 .env.*
 !.env.example
 *.tsbuildinfo
+apps/docs/storybook-static
+apps/docs/node_modules/.cache

@@ -17,15 +17,27 @@ Tooling: `@tdr/tsconfig`, `@tdr/eslint-config`. Docs app stub: [`apps/docs`](app
 
 ## Team roles (AI agents)
 
-Agents act as a product team. See [`AGENTS.md`](AGENTS.md) for task → role matrix and [`.cursor/rules/roles`](.cursor/rules/roles) for personas (10+ years expert profiles, DoD, handoffs).
+Agents act as a product team. Universal entry: [`AGENTS.md`](AGENTS.md). Rules and personas (SoT): [`agents/`](agents/). Tool adapters (Cursor, Claude, Copilot) only point there.
 
 Breaking / strong API changes require **Product Owner** approval — see [`docs/governance.md`](docs/governance.md).
 
 ## Docs
 
 - [Architecture](docs/architecture.md)
+- [Naming & folder structure](docs/naming.md)
+- [Component structure (Interface / Component)](docs/component-structure.md)
 - [Governance](docs/governance.md)
+- [API properties matrix](docs/api-matrix.md)
+- [MCP workflow](docs/mcp-workflow.md)
 - [Open design systems comparison](docs/comparisons/open-design-systems.md)
+- [Agent rules](agents/README.md)
+- [Tokens & theming](docs/tokens.md)
+- [Foundation tokens review](apps/docs/review/foundation-tokens/README.md)
+- [Figma export contract](packages/foundation/raw/EXPORT_CONTRACT.md)
+
+```bash
+pnpm tokens:normalize   # raw/figma-tokens.css → foundation CSS packs
+```
 
 ## Development
 

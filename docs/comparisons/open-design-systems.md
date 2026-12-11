@@ -42,6 +42,12 @@ We align hypotheses with known systems, then adopt patterns — not copy APIs 1:
 
 **Skip:** Ant Design as a runtime dependency or API clone.
 
+## Component anatomy (cross-cutting)
+
+**Take:** ShadCN colocation; Base UI `forwardRef` + a11y-first props; Atlassian-level public contract discipline.  
+**Apply in TDR:** `{Name}.types.ts` + `{Name}.tsx` + CSS Module + tests — see [`docs/component-structure.md`](../component-structure.md).  
+**Skip:** Single opaque `index.tsx`-only components; Chakra style-props; Ant Design API clones.
+
 ## Explicitly rejected defaults
 
 - Monolithic single package for everything

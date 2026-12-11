@@ -1,0 +1,12 @@
+---
+description: Язык общения — см. agents/communication.md (SoT)
+alwaysApply: true
+---
+
+# Communication
+
+Source of truth: [`agents/communication.md`](../../agents/communication.md). Follow that file. Summary:
+
+- Chat with the user in **Russian**.
+- Keep code, API names, and existing English docs untranslated.
+- On each new task: name the active role; consult open DS when relevant (`docs/comparisons/open-design-systems.md`).

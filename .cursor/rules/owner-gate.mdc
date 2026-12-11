@@ -1,15 +1,8 @@
 ---
-description: Owner gate — stop for strong/breaking design system changes
+description: Owner gate — see agents/owner-gate.md (SoT)
 alwaysApply: true
 ---
 
 # Owner gate
 
-Before merging **strong or breaking** changes (public API rename/removal, token rename/removal, new hard consumer deps, package boundary shifts):
-
-1. **Stop** — do not implement silently.
-2. Document why, consumer/brand impact, and migration.
-3. Get **Product Owner** decision (accept / reject / defer).
-4. Tech Lead reviews architecture fit when boundaries change.
-
-See `docs/governance.md` and role `roles/product-owner.mdc`.
+Source of truth: [`agents/owner-gate.md`](../../agents/owner-gate.md). Follow that file and `docs/governance.md`.

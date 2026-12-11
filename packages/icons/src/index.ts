@@ -1,6 +1,2 @@
-/**
- * @tdr/icons — tree-shakeable icon exports.
- * Stub — icons added from Figma in later iterations.
- */
-
-export {};
+export { Placeholder } from './icons/Placeholder';
+export { Spinner } from './icons/Spinner';

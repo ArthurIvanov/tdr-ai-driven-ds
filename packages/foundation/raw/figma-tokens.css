@@ -1,0 +1,808 @@
+/* @tdr-export version: 2 */
+/* @tdr-export source-file: TDR 01 */
+/* @tdr-export generated-at: 2026-12-11T13:06:29.217Z */
+
+/* @tdr-export layer: primitives */
+
+:root {
+  --tdr-base-white: #ffffff;
+  --tdr-blue-100: #dce8f9;
+  --tdr-blue-200: #cbddf6;
+  --tdr-blue-300: #85aeea;
+  --tdr-blue-400: #0b5ed6;
+  --tdr-blue-50: #f3f7fd;
+  --tdr-blue-500: #094bab;
+  --tdr-blue-600: #073c89;
+  --tdr-blue-700: #062f6b;
+  --tdr-blue-800: #031a3c;
+  --tdr-blue-900: #020e20;
+  --tdr-cyan-100: #d9ebf2;
+  --tdr-cyan-200: #c5e0ec;
+  --tdr-cyan-300: #66aecd;
+  --tdr-cyan-400: #0078ab;
+  --tdr-cyan-50: #f2f8fb;
+  --tdr-cyan-500: #006089;
+  --tdr-cyan-600: #004d6d;
+  --tdr-cyan-700: #003c56;
+  --tdr-cyan-800: #002230;
+  --tdr-cyan-900: #00121a;
+  --tdr-green-100: #d9ede7;
+  --tdr-green-200: #c5e3da;
+  --tdr-green-300: #7cc0ab;
+  --tdr-green-400: #01855d;
+  --tdr-green-50: #f2f9f7;
+  --tdr-green-500: #016a4a;
+  --tdr-green-600: #01553c;
+  --tdr-green-700: #01432f;
+  --tdr-green-800: #00251a;
+  --tdr-green-900: #00140e;
+  --tdr-grey-100: #e7eaec;
+  --tdr-grey-200: #dde0e4;
+  --tdr-grey-300: #b2b9c2;
+  --tdr-grey-400: #627083;
+  --tdr-grey-50: #f7f8f9;
+  --tdr-grey-500: #4e5a69;
+  --tdr-grey-600: #3f4854;
+  --tdr-grey-700: #313842;
+  --tdr-grey-800: #1b1f25;
+  --tdr-grey-900: #0f1114;
+  --tdr-pink-100: #f9dae6;
+  --tdr-pink-200: #f7cadb;
+  --tdr-pink-300: #ec83ab;
+  --tdr-pink-400: #d90757;
+  --tdr-pink-50: #fdf3f7;
+  --tdr-pink-500: #ae0646;
+  --tdr-pink-600: #8b0438;
+  --tdr-pink-700: #6d042c;
+  --tdr-pink-800: #3d0218;
+  --tdr-pink-900: #21010d;
+  --tdr-red-100: #fcdbdd;
+  --tdr-red-200: #fac7ca;
+  --tdr-red-300: #f48a8f;
+  --tdr-red-400: #ea111a;
+  --tdr-red-50: #fef3f4;
+  --tdr-red-500: #bb0e15;
+  --tdr-red-600: #960b11;
+  --tdr-red-700: #75090d;
+  --tdr-red-800: #420507;
+  --tdr-red-900: #230304;
+}
+
+/* @tdr-export layer: defaults mode:default */
+
+:root, [data-tdr-export-mode="default"] {
+  --tdr-0: 0px;
+  --tdr-1: 1px;
+  --tdr-10: 10px;
+  --tdr-12: 12px;
+  --tdr-128: 128px;
+  --tdr-14: 14px;
+  --tdr-16: 16px;
+  --tdr-18: 18px;
+  --tdr-2: 2px;
+  --tdr-20: 20px;
+  --tdr-24: 24px;
+  --tdr-256: 256px;
+  --tdr-28: 28px;
+  --tdr-32: 32px;
+  --tdr-36: 36px;
+  --tdr-4: 4px;
+  --tdr-40: 40px;
+  --tdr-48: 48px;
+  --tdr-512: 512px;
+  --tdr-56: 56px;
+  --tdr-6: 6px;
+  --tdr-64: 64px;
+  --tdr-72: 72px;
+  --tdr-8: 8px;
+  --tdr-80: 80px;
+  --tdr-96: 96px;
+  --tdr-brand-100: var(--tdr-blue-100);
+  --tdr-brand-200: var(--tdr-blue-200);
+  --tdr-brand-300: var(--tdr-blue-300);
+  --tdr-brand-400: var(--tdr-blue-400);
+  --tdr-brand-50: var(--tdr-blue-50);
+  --tdr-brand-500: var(--tdr-blue-500);
+  --tdr-brand-600: var(--tdr-blue-600);
+  --tdr-brand-700: var(--tdr-blue-700);
+  --tdr-brand-800: var(--tdr-blue-800);
+  --tdr-brand-900: var(--tdr-blue-900);
+  --tdr-fontFamily-base: "Inter";
+  --tdr-fontFamily-monospace: "monospace";
+  --tdr-fontSize-base: var(--tdr-16);
+  --tdr-fontSize-extraSmall: var(--tdr-12);
+  --tdr-fontSize-h1: var(--tdr-48);
+  --tdr-fontSize-h2: var(--tdr-40);
+  --tdr-fontSize-h3: var(--tdr-32);
+  --tdr-fontSize-h4: var(--tdr-24);
+  --tdr-fontSize-h5: var(--tdr-18);
+  --tdr-fontSize-h6: var(--tdr-16);
+  --tdr-fontSize-small: var(--tdr-14);
+  --tdr-fontWeight-medium: 500;
+  --tdr-fontWeight-medium-italic: 500;
+  --tdr-fontWeight-regular: 400;
+  --tdr-fontWeight-semiBold: 600;
+  --tdr-fontWeight-semiBold-italic: 600;
+  --tdr-full: var(--tdr-512);
+  --tdr-l: var(--tdr-8);
+  --tdr-layout-grouped: var(--tdr-16);
+  --tdr-layout-noGap: var(--tdr-0);
+  --tdr-layout-related: var(--tdr-8);
+  --tdr-layout-section: var(--tdr-48);
+  --tdr-layout-subSection: var(--tdr-24);
+  --tdr-lineHeight-base: var(--tdr-24);
+  --tdr-lineHeight-extraSmall: var(--tdr-16);
+  --tdr-lineHeight-h1: var(--tdr-56);
+  --tdr-lineHeight-h2: var(--tdr-48);
+  --tdr-lineHeight-h3: var(--tdr-40);
+  --tdr-lineHeight-h4: var(--tdr-32);
+  --tdr-lineHeight-h5: var(--tdr-24);
+  --tdr-lineHeight-h6: var(--tdr-24);
+  --tdr-lineHeight-small: var(--tdr-20);
+  --tdr-m: var(--tdr-6);
+  --tdr-s: var(--tdr-2);
+  --tdr-xl: var(--tdr-16);
+  --tdr-xs: var(--tdr-1);
+}
+
+/* @tdr-export layer: color-mode mode:dark */
+
+[data-tdr-export-mode="dark"] {
+  --tdr-bg-blue-bold-active: var(--tdr-blue-100);
+  --tdr-bg-blue-bold-enabled: var(--tdr-blue-300);
+  --tdr-bg-blue-bold-hover: var(--tdr-blue-200);
+  --tdr-bg-blue-calm-active: var(--tdr-blue-600);
+  --tdr-bg-blue-calm-enabled: var(--tdr-blue-800);
+  --tdr-bg-blue-calm-hover: var(--tdr-blue-700);
+  --tdr-bg-blue-loud-active: var(--tdr-blue-50);
+  --tdr-bg-blue-loud-enabled: var(--tdr-blue-200);
+  --tdr-bg-blue-loud-hover: var(--tdr-blue-100);
+  --tdr-bg-bold: var(--tdr-grey-100);
+  --tdr-bg-calm: var(--tdr-grey-800);
+  --tdr-bg-calmInverted: var(--tdr-base-white);
+  --tdr-bg-critical-bold-active: var(--tdr-red-100);
+  --tdr-bg-critical-bold-enabled: var(--tdr-red-300);
+  --tdr-bg-critical-bold-hover: var(--tdr-red-200);
+  --tdr-bg-critical-calm-active: var(--tdr-red-600);
+  --tdr-bg-critical-calm-enabled: var(--tdr-red-800);
+  --tdr-bg-critical-calm-hover: var(--tdr-red-700);
+  --tdr-bg-critical-loud-active: var(--tdr-red-50);
+  --tdr-bg-critical-loud-enabled: var(--tdr-red-200);
+  --tdr-bg-critical-loud-hover: var(--tdr-red-100);
+  --tdr-bg-cyan-bold-active: var(--tdr-cyan-100);
+  --tdr-bg-cyan-bold-enabled: var(--tdr-cyan-300);
+  --tdr-bg-cyan-bold-hover: var(--tdr-cyan-200);
+  --tdr-bg-cyan-calm-active: var(--tdr-cyan-600);
+  --tdr-bg-cyan-calm-enabled: var(--tdr-cyan-800);
+  --tdr-bg-cyan-calm-hover: var(--tdr-cyan-700);
+  --tdr-bg-cyan-loud-active: var(--tdr-cyan-50);
+  --tdr-bg-cyan-loud-enabled: var(--tdr-cyan-200);
+  --tdr-bg-cyan-loud-hover: var(--tdr-cyan-100);
+  --tdr-bg-darkStatic: var(--tdr-grey-800);
+  --tdr-bg-disabled: var(--tdr-grey-700);
+  --tdr-bg-green-bold-active: var(--tdr-green-100);
+  --tdr-bg-green-bold-enabled: var(--tdr-green-300);
+  --tdr-bg-green-bold-hover: var(--tdr-green-200);
+  --tdr-bg-green-calm-active: var(--tdr-green-600);
+  --tdr-bg-green-calm-enabled: var(--tdr-green-800);
+  --tdr-bg-green-calm-hover: var(--tdr-green-700);
+  --tdr-bg-green-loud-active: var(--tdr-green-50);
+  --tdr-bg-green-loud-enabled: var(--tdr-green-200);
+  --tdr-bg-green-loud-hover: var(--tdr-green-100);
+  --tdr-bg-grey-bold-active: var(--tdr-grey-100);
+  --tdr-bg-grey-bold-enabled: var(--tdr-grey-300);
+  --tdr-bg-grey-bold-hover: var(--tdr-grey-200);
+  --tdr-bg-grey-calm-active: var(--tdr-grey-600);
+  --tdr-bg-grey-calm-enabled: var(--tdr-grey-800);
+  --tdr-bg-grey-calm-hover: var(--tdr-grey-700);
+  --tdr-bg-grey-loud-active: var(--tdr-grey-50);
+  --tdr-bg-grey-loud-enabled: var(--tdr-grey-200);
+  --tdr-bg-grey-loud-hover: var(--tdr-grey-100);
+  --tdr-bg-lead-calm-active: var(--tdr-blue-600);
+  --tdr-bg-lead-calm-enabled: var(--tdr-blue-800);
+  --tdr-bg-lead-calm-hover: var(--tdr-blue-700);
+  --tdr-bg-lead-loud-active: var(--tdr-brand-50);
+  --tdr-bg-lead-loud-enabled: var(--tdr-brand-200);
+  --tdr-bg-lead-loud-hover: var(--tdr-brand-100);
+  --tdr-bg-lead-loudStatic-active: var(--tdr-brand-600);
+  --tdr-bg-lead-loudStatic-enabled: var(--tdr-brand-400);
+  --tdr-bg-lead-loudStatic-hover: var(--tdr-brand-500);
+  --tdr-bg-lightStatic: var(--tdr-base-white);
+  --tdr-bg-neutral-global-calm: var(--tdr-grey-900);
+  --tdr-bg-pink-bold-active: var(--tdr-pink-100);
+  --tdr-bg-pink-bold-enabled: var(--tdr-pink-300);
+  --tdr-bg-pink-bold-hover: var(--tdr-pink-200);
+  --tdr-bg-pink-calm-active: var(--tdr-pink-600);
+  --tdr-bg-pink-calm-enabled: var(--tdr-pink-800);
+  --tdr-bg-pink-calm-hover: var(--tdr-pink-700);
+  --tdr-bg-pink-loud-active: var(--tdr-pink-50);
+  --tdr-bg-pink-loud-enabled: var(--tdr-pink-200);
+  --tdr-bg-pink-loud-hover: var(--tdr-pink-100);
+  --tdr-bg-transparent: rgba(255, 255, 255, 0.0001);
+  --tdr-br-blue-bold-enabled: var(--tdr-blue-300);
+  --tdr-br-blue-calm-enabled: var(--tdr-blue-600);
+  --tdr-br-critical-bold-enabled: var(--tdr-red-300);
+  --tdr-br-critical-calm-enabled: var(--tdr-red-600);
+  --tdr-br-cyan-bold-enabled: var(--tdr-cyan-300);
+  --tdr-br-cyan-calm-enabled: var(--tdr-cyan-600);
+  --tdr-br-disabled: var(--tdr-grey-800);
+  --tdr-br-green-bold-enabled: var(--tdr-green-300);
+  --tdr-br-green-calm-enabled: var(--tdr-green-600);
+  --tdr-br-grey-bold-enabled: var(--tdr-grey-300);
+  --tdr-br-grey-calm-enabled: var(--tdr-grey-600);
+  --tdr-br-grey-loud-enabled: var(--tdr-grey-300);
+  --tdr-br-lead-calm-active: var(--tdr-blue-900);
+  --tdr-br-lead-calm-enabled: var(--tdr-blue-700);
+  --tdr-br-lead-calm-hover: var(--tdr-blue-800);
+  --tdr-br-lead-inverted-active: var(--tdr-blue-600);
+  --tdr-br-lead-inverted-enabled: var(--tdr-blue-400);
+  --tdr-br-lead-inverted-hover: var(--tdr-blue-500);
+  --tdr-br-lead-loud-active: var(--tdr-blue-50);
+  --tdr-br-lead-loud-enabled: var(--tdr-blue-200);
+  --tdr-br-lead-loud-hover: var(--tdr-blue-100);
+  --tdr-br-lead-onDark-active: var(--tdr-blue-50);
+  --tdr-br-lead-onDark-enabled: var(--tdr-blue-200);
+  --tdr-br-lead-onDark-hover: var(--tdr-blue-100);
+  --tdr-br-lead-onLight-active: var(--tdr-blue-600);
+  --tdr-br-lead-onLight-enabled: var(--tdr-blue-400);
+  --tdr-br-lead-onLight-hover: var(--tdr-blue-500);
+  --tdr-br-pink-bold-enabled: var(--tdr-pink-300);
+  --tdr-br-pink-calm-enabled: var(--tdr-pink-600);
+  --tdr-fg-blue-calm-enabled: var(--tdr-blue-800);
+  --tdr-fg-blue-loud-enabled: var(--tdr-blue-200);
+  --tdr-fg-critical-calm-enabled: var(--tdr-red-800);
+  --tdr-fg-critical-loud-enabled: var(--tdr-red-200);
+  --tdr-fg-cyan-calm-enabled: var(--tdr-cyan-800);
+  --tdr-fg-cyan-loud-enabled: var(--tdr-cyan-200);
+  --tdr-fg-disabled: var(--tdr-grey-700);
+  --tdr-fg-green-calm-enabled: var(--tdr-green-800);
+  --tdr-fg-green-loud-enabled: var(--tdr-green-200);
+  --tdr-fg-grey-calm-active: var(--tdr-grey-600);
+  --tdr-fg-grey-calm-enabled: var(--tdr-grey-800);
+  --tdr-fg-grey-calm-hover: var(--tdr-grey-700);
+  --tdr-fg-grey-loud-active: var(--tdr-grey-100);
+  --tdr-fg-grey-loud-enabled: var(--tdr-grey-300);
+  --tdr-fg-grey-loud-hover: var(--tdr-grey-200);
+  --tdr-fg-inverted: var(--tdr-grey-700);
+  --tdr-fg-lead-calm-active: var(--tdr-blue-400);
+  --tdr-fg-lead-calm-enabled: var(--tdr-blue-600);
+  --tdr-fg-lead-calm-hover: var(--tdr-blue-500);
+  --tdr-fg-lead-inverted-active: var(--tdr-blue-600);
+  --tdr-fg-lead-inverted-enabled: var(--tdr-blue-400);
+  --tdr-fg-lead-inverted-hover: var(--tdr-blue-500);
+  --tdr-fg-lead-loud-active: var(--tdr-blue-50);
+  --tdr-fg-lead-loud-enabled: var(--tdr-blue-200);
+  --tdr-fg-lead-loud-hover: var(--tdr-blue-100);
+  --tdr-fg-lead-onDark-active: var(--tdr-blue-50);
+  --tdr-fg-lead-onDark-enabled: var(--tdr-blue-200);
+  --tdr-fg-lead-onDark-hover: var(--tdr-blue-100);
+  --tdr-fg-lead-onLight-active: var(--tdr-blue-600);
+  --tdr-fg-lead-onLight-enabled: var(--tdr-blue-400);
+  --tdr-fg-lead-onLight-hover: var(--tdr-blue-500);
+  --tdr-fg-main: var(--tdr-grey-100);
+  --tdr-fg-pink-calm-enabled: var(--tdr-pink-800);
+  --tdr-fg-pink-loud-enabled: var(--tdr-pink-200);
+}
+
+/* @tdr-export layer: color-mode mode:light */
+
+:root, [data-tdr-export-mode="light"] {
+  --tdr-bg-blue-bold-active: var(--tdr-blue-700);
+  --tdr-bg-blue-bold-enabled: var(--tdr-blue-500);
+  --tdr-bg-blue-bold-hover: var(--tdr-blue-600);
+  --tdr-bg-blue-calm-active: var(--tdr-blue-200);
+  --tdr-bg-blue-calm-enabled: var(--tdr-blue-50);
+  --tdr-bg-blue-calm-hover: var(--tdr-blue-100);
+  --tdr-bg-blue-loud-active: var(--tdr-blue-600);
+  --tdr-bg-blue-loud-enabled: var(--tdr-blue-400);
+  --tdr-bg-blue-loud-hover: var(--tdr-blue-500);
+  --tdr-bg-bold: var(--tdr-grey-800);
+  --tdr-bg-calm: var(--tdr-base-white);
+  --tdr-bg-calmInverted: var(--tdr-grey-800);
+  --tdr-bg-critical-bold-active: var(--tdr-red-700);
+  --tdr-bg-critical-bold-enabled: var(--tdr-red-500);
+  --tdr-bg-critical-bold-hover: var(--tdr-red-600);
+  --tdr-bg-critical-calm-active: var(--tdr-red-200);
+  --tdr-bg-critical-calm-enabled: var(--tdr-red-50);
+  --tdr-bg-critical-calm-hover: var(--tdr-red-100);
+  --tdr-bg-critical-loud-active: var(--tdr-red-600);
+  --tdr-bg-critical-loud-enabled: var(--tdr-red-400);
+  --tdr-bg-critical-loud-hover: var(--tdr-red-500);
+  --tdr-bg-cyan-bold-active: var(--tdr-cyan-700);
+  --tdr-bg-cyan-bold-enabled: var(--tdr-cyan-500);
+  --tdr-bg-cyan-bold-hover: var(--tdr-cyan-600);
+  --tdr-bg-cyan-calm-active: var(--tdr-cyan-200);
+  --tdr-bg-cyan-calm-enabled: var(--tdr-cyan-50);
+  --tdr-bg-cyan-calm-hover: var(--tdr-cyan-100);
+  --tdr-bg-cyan-loud-active: var(--tdr-cyan-600);
+  --tdr-bg-cyan-loud-enabled: var(--tdr-cyan-400);
+  --tdr-bg-cyan-loud-hover: var(--tdr-cyan-500);
+  --tdr-bg-darkStatic: var(--tdr-grey-800);
+  --tdr-bg-disabled: var(--tdr-grey-100);
+  --tdr-bg-green-bold-active: var(--tdr-green-700);
+  --tdr-bg-green-bold-enabled: var(--tdr-green-500);
+  --tdr-bg-green-bold-hover: var(--tdr-green-600);
+  --tdr-bg-green-calm-active: var(--tdr-green-200);
+  --tdr-bg-green-calm-enabled: var(--tdr-green-50);
+  --tdr-bg-green-calm-hover: var(--tdr-green-100);
+  --tdr-bg-green-loud-active: var(--tdr-green-600);
+  --tdr-bg-green-loud-enabled: var(--tdr-green-400);
+  --tdr-bg-green-loud-hover: var(--tdr-green-500);
+  --tdr-bg-grey-bold-active: var(--tdr-grey-700);
+  --tdr-bg-grey-bold-enabled: var(--tdr-grey-500);
+  --tdr-bg-grey-bold-hover: var(--tdr-grey-600);
+  --tdr-bg-grey-calm-active: var(--tdr-grey-200);
+  --tdr-bg-grey-calm-enabled: var(--tdr-grey-50);
+  --tdr-bg-grey-calm-hover: var(--tdr-grey-100);
+  --tdr-bg-grey-loud-active: var(--tdr-grey-600);
+  --tdr-bg-grey-loud-enabled: var(--tdr-grey-400);
+  --tdr-bg-grey-loud-hover: var(--tdr-grey-500);
+  --tdr-bg-lead-calm-active: var(--tdr-brand-200);
+  --tdr-bg-lead-calm-enabled: var(--tdr-brand-50);
+  --tdr-bg-lead-calm-hover: var(--tdr-brand-100);
+  --tdr-bg-lead-loud-active: var(--tdr-brand-600);
+  --tdr-bg-lead-loud-enabled: var(--tdr-brand-400);
+  --tdr-bg-lead-loud-hover: var(--tdr-brand-500);
+  --tdr-bg-lead-loudStatic-active: var(--tdr-brand-600);
+  --tdr-bg-lead-loudStatic-enabled: var(--tdr-brand-400);
+  --tdr-bg-lead-loudStatic-hover: var(--tdr-brand-500);
+  --tdr-bg-lightStatic: var(--tdr-base-white);
+  --tdr-bg-neutral-global-calm: var(--tdr-grey-50);
+  --tdr-bg-pink-bold-active: var(--tdr-pink-700);
+  --tdr-bg-pink-bold-enabled: var(--tdr-pink-500);
+  --tdr-bg-pink-bold-hover: var(--tdr-pink-600);
+  --tdr-bg-pink-calm-active: var(--tdr-pink-200);
+  --tdr-bg-pink-calm-enabled: var(--tdr-pink-50);
+  --tdr-bg-pink-calm-hover: var(--tdr-pink-100);
+  --tdr-bg-pink-loud-active: var(--tdr-pink-600);
+  --tdr-bg-pink-loud-enabled: var(--tdr-pink-400);
+  --tdr-bg-pink-loud-hover: var(--tdr-pink-500);
+  --tdr-bg-transparent: rgba(255, 255, 255, 0.0001);
+  --tdr-br-blue-bold-enabled: var(--tdr-blue-500);
+  --tdr-br-blue-calm-enabled: var(--tdr-blue-100);
+  --tdr-br-critical-bold-enabled: var(--tdr-red-500);
+  --tdr-br-critical-calm-enabled: var(--tdr-red-100);
+  --tdr-br-cyan-bold-enabled: var(--tdr-cyan-500);
+  --tdr-br-cyan-calm-enabled: var(--tdr-cyan-100);
+  --tdr-br-disabled: var(--tdr-grey-100);
+  --tdr-br-green-bold-enabled: var(--tdr-green-500);
+  --tdr-br-green-calm-enabled: var(--tdr-green-100);
+  --tdr-br-grey-bold-enabled: var(--tdr-grey-500);
+  --tdr-br-grey-calm-enabled: var(--tdr-grey-200);
+  --tdr-br-grey-loud-enabled: var(--tdr-grey-400);
+  --tdr-br-lead-calm-active: var(--tdr-blue-50);
+  --tdr-br-lead-calm-enabled: var(--tdr-blue-200);
+  --tdr-br-lead-calm-hover: var(--tdr-blue-100);
+  --tdr-br-lead-inverted-active: var(--tdr-blue-50);
+  --tdr-br-lead-inverted-enabled: var(--tdr-blue-200);
+  --tdr-br-lead-inverted-hover: var(--tdr-blue-100);
+  --tdr-br-lead-loud-active: var(--tdr-blue-600);
+  --tdr-br-lead-loud-enabled: var(--tdr-blue-400);
+  --tdr-br-lead-loud-hover: var(--tdr-blue-500);
+  --tdr-br-lead-onDark-active: var(--tdr-blue-50);
+  --tdr-br-lead-onDark-enabled: var(--tdr-blue-200);
+  --tdr-br-lead-onDark-hover: var(--tdr-blue-100);
+  --tdr-br-lead-onLight-active: var(--tdr-blue-600);
+  --tdr-br-lead-onLight-enabled: var(--tdr-blue-400);
+  --tdr-br-lead-onLight-hover: var(--tdr-blue-500);
+  --tdr-br-pink-bold-enabled: var(--tdr-pink-500);
+  --tdr-br-pink-calm-enabled: var(--tdr-pink-100);
+  --tdr-fg-blue-calm-enabled: var(--tdr-blue-50);
+  --tdr-fg-blue-loud-enabled: var(--tdr-blue-400);
+  --tdr-fg-critical-calm-enabled: var(--tdr-red-50);
+  --tdr-fg-critical-loud-enabled: var(--tdr-red-400);
+  --tdr-fg-cyan-calm-enabled: var(--tdr-cyan-50);
+  --tdr-fg-cyan-loud-enabled: var(--tdr-cyan-400);
+  --tdr-fg-disabled: var(--tdr-grey-300);
+  --tdr-fg-green-calm-enabled: var(--tdr-green-50);
+  --tdr-fg-green-loud-enabled: var(--tdr-green-400);
+  --tdr-fg-grey-calm-active: var(--tdr-grey-200);
+  --tdr-fg-grey-calm-enabled: var(--tdr-grey-50);
+  --tdr-fg-grey-calm-hover: var(--tdr-grey-100);
+  --tdr-fg-grey-loud-active: var(--tdr-grey-600);
+  --tdr-fg-grey-loud-enabled: var(--tdr-grey-400);
+  --tdr-fg-grey-loud-hover: var(--tdr-grey-500);
+  --tdr-fg-inverted: var(--tdr-grey-100);
+  --tdr-fg-lead-calm-active: var(--tdr-blue-300);
+  --tdr-fg-lead-calm-enabled: var(--tdr-blue-100);
+  --tdr-fg-lead-calm-hover: var(--tdr-blue-200);
+  --tdr-fg-lead-inverted-active: var(--tdr-blue-50);
+  --tdr-fg-lead-inverted-enabled: var(--tdr-blue-200);
+  --tdr-fg-lead-inverted-hover: var(--tdr-blue-100);
+  --tdr-fg-lead-loud-active: var(--tdr-blue-600);
+  --tdr-fg-lead-loud-enabled: var(--tdr-blue-400);
+  --tdr-fg-lead-loud-hover: var(--tdr-blue-500);
+  --tdr-fg-lead-onDark-active: var(--tdr-blue-50);
+  --tdr-fg-lead-onDark-enabled: var(--tdr-blue-200);
+  --tdr-fg-lead-onDark-hover: var(--tdr-blue-100);
+  --tdr-fg-lead-onLight-active: var(--tdr-blue-600);
+  --tdr-fg-lead-onLight-enabled: var(--tdr-blue-400);
+  --tdr-fg-lead-onLight-hover: var(--tdr-blue-500);
+  --tdr-fg-main: var(--tdr-grey-700);
+  --tdr-fg-pink-calm-enabled: var(--tdr-pink-50);
+  --tdr-fg-pink-loud-enabled: var(--tdr-pink-400);
+}
+
+/* @tdr-export layer: brand mode:internal */
+
+[data-tdr-export-mode="internal"] {
+  --tdr-brand-100: var(--tdr-cyan-100);
+  --tdr-brand-200: var(--tdr-cyan-200);
+  --tdr-brand-300: var(--tdr-cyan-300);
+  --tdr-brand-400: var(--tdr-cyan-400);
+  --tdr-brand-50: var(--tdr-cyan-50);
+  --tdr-brand-500: var(--tdr-cyan-500);
+  --tdr-brand-600: var(--tdr-cyan-600);
+  --tdr-brand-700: var(--tdr-cyan-700);
+  --tdr-brand-800: var(--tdr-cyan-800);
+  --tdr-brand-900: var(--tdr-cyan-900);
+  --tdr-fontFamily-base: "Serif";
+  --tdr-fontFamily-monospace: "monospace";
+  --tdr-fontSize-base: var(--tdr-14);
+  --tdr-fontSize-extraSmall: var(--tdr-10);
+  --tdr-fontSize-h1: var(--tdr-40);
+  --tdr-fontSize-h2: var(--tdr-36);
+  --tdr-fontSize-h3: var(--tdr-28);
+  --tdr-fontSize-h4: var(--tdr-20);
+  --tdr-fontSize-h5: var(--tdr-16);
+  --tdr-fontSize-h6: var(--tdr-16);
+  --tdr-fontSize-small: var(--tdr-12);
+  --tdr-fontWeight-medium: 500;
+  --tdr-fontWeight-medium-italic: 500;
+  --tdr-fontWeight-regular: 400;
+  --tdr-fontWeight-semiBold: 600;
+  --tdr-fontWeight-semiBold-italic: 600;
+  --tdr-lineHeight-base: var(--tdr-24);
+  --tdr-lineHeight-extraSmall: var(--tdr-16);
+  --tdr-lineHeight-h1: var(--tdr-56);
+  --tdr-lineHeight-h2: var(--tdr-48);
+  --tdr-lineHeight-h3: var(--tdr-40);
+  --tdr-lineHeight-h4: var(--tdr-32);
+  --tdr-lineHeight-h5: var(--tdr-24);
+  --tdr-lineHeight-h6: var(--tdr-24);
+  --tdr-lineHeight-small: var(--tdr-20);
+}
+
+/* @tdr-export layer: brand mode:lead */
+
+[data-tdr-export-mode="lead"] {
+  --tdr-brand-100: var(--tdr-green-100);
+  --tdr-brand-200: var(--tdr-green-200);
+  --tdr-brand-300: var(--tdr-green-300);
+  --tdr-brand-400: var(--tdr-green-400);
+  --tdr-brand-50: var(--tdr-green-50);
+  --tdr-brand-500: var(--tdr-green-500);
+  --tdr-brand-600: var(--tdr-green-600);
+  --tdr-brand-700: var(--tdr-green-700);
+  --tdr-brand-800: var(--tdr-green-800);
+  --tdr-brand-900: var(--tdr-green-900);
+}
+
+/* @tdr-export layer: radius mode:relaxed */
+
+[data-tdr-export-mode="relaxed"] {
+  --tdr-full: var(--tdr-24);
+  --tdr-l: var(--tdr-12);
+  --tdr-m: var(--tdr-8);
+  --tdr-s: var(--tdr-4);
+  --tdr-xl: var(--tdr-24);
+  --tdr-xs: var(--tdr-2);
+}
+
+/* @tdr-export layer: spacing mode:large */
+
+[data-tdr-export-mode="large"] {
+  --tdr-layout-grouped: var(--tdr-18);
+  --tdr-layout-noGap: var(--tdr-0);
+  --tdr-layout-related: var(--tdr-12);
+  --tdr-layout-section: var(--tdr-56);
+  --tdr-layout-subSection: var(--tdr-32);
+}
+
+/* @tdr-export layer: density mode:density-MD */
+
+[data-tdr-export-mode="density-MD"] {
+  --tdr-fontFamily-component: var(--tdr-fontFamily-base);
+  --tdr-fontFamily-heading: var(--tdr-fontFamily-base);
+  --tdr-fontFamily-text: var(--tdr-fontFamily-base);
+  --tdr-fontSize-component-base: var(--tdr-fontSize-base);
+  --tdr-fontSize-component-extraSmall: var(--tdr-fontSize-small);
+  --tdr-fontSize-component-small: var(--tdr-fontSize-small);
+  --tdr-fontSize-heading-h1: var(--tdr-fontSize-h2);
+  --tdr-fontSize-heading-h2: var(--tdr-fontSize-h3);
+  --tdr-fontSize-heading-h3: var(--tdr-fontSize-h4);
+  --tdr-fontSize-heading-h4: var(--tdr-fontSize-h5);
+  --tdr-fontSize-heading-h5: var(--tdr-fontSize-h6);
+  --tdr-fontSize-heading-h6: var(--tdr-fontSize-base);
+  --tdr-fontSize-text-base: var(--tdr-fontSize-small);
+  --tdr-fontSize-text-extraSmall: var(--tdr-fontSize-small);
+  --tdr-fontSize-text-small: var(--tdr-fontSize-small);
+  --tdr-lineHeight-component-base: var(--tdr-lineHeight-base);
+  --tdr-lineHeight-component-extraSmall: var(--tdr-lineHeight-extraSmall);
+  --tdr-lineHeight-component-small: var(--tdr-lineHeight-small);
+  --tdr-lineHeight-heading-h1: var(--tdr-lineHeight-h2);
+  --tdr-lineHeight-heading-h2: var(--tdr-lineHeight-h3);
+  --tdr-lineHeight-heading-h3: var(--tdr-lineHeight-h4);
+  --tdr-lineHeight-heading-h4: var(--tdr-lineHeight-h5);
+  --tdr-lineHeight-heading-h5: var(--tdr-lineHeight-h6);
+  --tdr-lineHeight-heading-h6: var(--tdr-lineHeight-base);
+  --tdr-lineHeight-text-base: var(--tdr-lineHeight-small);
+  --tdr-lineHeight-text-extraSmall: var(--tdr-lineHeight-extraSmall);
+  --tdr-lineHeight-text-small: var(--tdr-lineHeight-extraSmall);
+}
+
+/* @tdr-export layer: density mode:density-XL */
+
+:root, [data-tdr-export-mode="density-XL"] {
+  --tdr-fontFamily-component: var(--tdr-fontFamily-base);
+  --tdr-fontFamily-heading: var(--tdr-fontFamily-base);
+  --tdr-fontFamily-text: var(--tdr-fontFamily-base);
+  --tdr-fontSize-component-base: var(--tdr-fontSize-base);
+  --tdr-fontSize-component-extraSmall: var(--tdr-fontSize-extraSmall);
+  --tdr-fontSize-component-small: var(--tdr-fontSize-small);
+  --tdr-fontSize-heading-h1: var(--tdr-fontSize-h1);
+  --tdr-fontSize-heading-h2: var(--tdr-fontSize-h2);
+  --tdr-fontSize-heading-h3: var(--tdr-fontSize-h3);
+  --tdr-fontSize-heading-h4: var(--tdr-fontSize-h4);
+  --tdr-fontSize-heading-h5: var(--tdr-fontSize-h5);
+  --tdr-fontSize-heading-h6: var(--tdr-fontSize-h6);
+  --tdr-fontSize-text-base: var(--tdr-fontSize-base);
+  --tdr-fontSize-text-extraSmall: var(--tdr-fontSize-extraSmall);
+  --tdr-fontSize-text-small: var(--tdr-fontSize-small);
+  --tdr-height-2xLarge: var(--tdr-64);
+  --tdr-height-2xSmall: var(--tdr-16);
+  --tdr-height-3xSmall: var(--tdr-8);
+  --tdr-height-4xSmall: var(--tdr-4);
+  --tdr-height-base: var(--tdr-40);
+  --tdr-height-large: var(--tdr-48);
+  --tdr-height-small: var(--tdr-32);
+  --tdr-height-xLarge: var(--tdr-56);
+  --tdr-height-xSmall: var(--tdr-24);
+  --tdr-lineHeight-component-base: var(--tdr-lineHeight-base);
+  --tdr-lineHeight-component-extraSmall: var(--tdr-lineHeight-extraSmall);
+  --tdr-lineHeight-component-small: var(--tdr-lineHeight-small);
+  --tdr-lineHeight-heading-h1: var(--tdr-lineHeight-h1);
+  --tdr-lineHeight-heading-h2: var(--tdr-lineHeight-h2);
+  --tdr-lineHeight-heading-h3: var(--tdr-lineHeight-h3);
+  --tdr-lineHeight-heading-h4: var(--tdr-lineHeight-h4);
+  --tdr-lineHeight-heading-h5: var(--tdr-lineHeight-h5);
+  --tdr-lineHeight-heading-h6: var(--tdr-lineHeight-h6);
+  --tdr-lineHeight-text-base: var(--tdr-lineHeight-base);
+  --tdr-lineHeight-text-extraSmall: var(--tdr-lineHeight-extraSmall);
+  --tdr-lineHeight-text-small: var(--tdr-lineHeight-small);
+  --tdr-paddings-2xl: var(--tdr-20);
+  --tdr-paddings-2xs: var(--tdr-4);
+  --tdr-paddings-3xl: var(--tdr-24);
+  --tdr-paddings-3xs: var(--tdr-2);
+  --tdr-paddings-4xl: var(--tdr-32);
+  --tdr-paddings-4xs: var(--tdr-1);
+  --tdr-paddings-lg: var(--tdr-12);
+  --tdr-paddings-md: var(--tdr-10);
+  --tdr-paddings-none: var(--tdr-0);
+  --tdr-paddings-sm: var(--tdr-8);
+  --tdr-paddings-xl: var(--tdr-16);
+  --tdr-paddings-xs: var(--tdr-6);
+}
+
+/* @tdr-export layer: density mode:density-XS */
+
+[data-tdr-export-mode="density-XS"] {
+  --tdr-fontFamily-component: var(--tdr-fontFamily-base);
+  --tdr-fontFamily-heading: var(--tdr-fontFamily-base);
+  --tdr-fontFamily-text: var(--tdr-fontFamily-base);
+  --tdr-fontSize-component-base: var(--tdr-fontSize-base);
+  --tdr-fontSize-component-extraSmall: var(--tdr-fontSize-small);
+  --tdr-fontSize-component-small: var(--tdr-fontSize-small);
+  --tdr-fontSize-heading-h1: var(--tdr-fontSize-h3);
+  --tdr-fontSize-heading-h2: var(--tdr-fontSize-h4);
+  --tdr-fontSize-heading-h3: var(--tdr-fontSize-h5);
+  --tdr-fontSize-heading-h4: var(--tdr-fontSize-h6);
+  --tdr-fontSize-heading-h5: var(--tdr-fontSize-h6);
+  --tdr-fontSize-heading-h6: var(--tdr-fontSize-base);
+  --tdr-fontSize-text-base: var(--tdr-fontSize-small);
+  --tdr-fontSize-text-extraSmall: var(--tdr-fontSize-small);
+  --tdr-fontSize-text-small: var(--tdr-fontSize-small);
+  --tdr-lineHeight-component-base: var(--tdr-lineHeight-base);
+  --tdr-lineHeight-component-extraSmall: var(--tdr-lineHeight-extraSmall);
+  --tdr-lineHeight-component-small: var(--tdr-lineHeight-small);
+  --tdr-lineHeight-heading-h1: var(--tdr-lineHeight-h3);
+  --tdr-lineHeight-heading-h2: var(--tdr-lineHeight-h4);
+  --tdr-lineHeight-heading-h3: var(--tdr-lineHeight-h4);
+  --tdr-lineHeight-heading-h4: var(--tdr-lineHeight-h6);
+  --tdr-lineHeight-heading-h5: var(--tdr-lineHeight-h6);
+  --tdr-lineHeight-heading-h6: var(--tdr-lineHeight-base);
+  --tdr-lineHeight-text-base: var(--tdr-lineHeight-small);
+  --tdr-lineHeight-text-extraSmall: var(--tdr-lineHeight-extraSmall);
+  --tdr-lineHeight-text-small: var(--tdr-lineHeight-extraSmall);
+}
+
+/* @tdr-export layer: typography-utilities */
+
+.tdr-text-component-base-medium {
+  font-family: var(--tdr-fontFamily-component);
+  font-size: var(--tdr-fontSize-component-base);
+  font-weight: 500;
+  letter-spacing: normal;
+  line-height: var(--tdr-lineHeight-component-base);
+}
+
+/* @tdr-export layer: typography-utilities */
+
+.tdr-text-component-base-regular {
+  font-family: var(--tdr-fontFamily-component);
+  font-size: var(--tdr-fontSize-component-base);
+  font-weight: 400;
+  letter-spacing: normal;
+  line-height: var(--tdr-lineHeight-component-base);
+}
+
+/* @tdr-export layer: typography-utilities */
+
+.tdr-text-component-extrasmall-medium {
+  font-family: var(--tdr-fontFamily-component);
+  font-size: var(--tdr-fontSize-component-extraSmall);
+  font-weight: 500;
+  letter-spacing: normal;
+  line-height: var(--tdr-lineHeight-component-extraSmall);
+}
+
+/* @tdr-export layer: typography-utilities */
+
+.tdr-text-component-extrasmall-regular {
+  font-family: var(--tdr-fontFamily-component);
+  font-size: var(--tdr-fontSize-component-extraSmall);
+  font-weight: 400;
+  letter-spacing: normal;
+  line-height: var(--tdr-lineHeight-component-extraSmall);
+}
+
+/* @tdr-export layer: typography-utilities */
+
+.tdr-text-component-small-medium {
+  font-family: var(--tdr-fontFamily-component);
+  font-size: var(--tdr-fontSize-component-small);
+  font-weight: 500;
+  letter-spacing: normal;
+  line-height: var(--tdr-lineHeight-component-small);
+}
+
+/* @tdr-export layer: typography-utilities */
+
+.tdr-text-component-small-regular {
+  font-family: var(--tdr-fontFamily-component);
+  font-size: var(--tdr-fontSize-component-small);
+  font-weight: 400;
+  letter-spacing: normal;
+  line-height: var(--tdr-lineHeight-component-small);
+}
+
+/* @tdr-export layer: typography-utilities */
+
+.tdr-text-heading-h1 {
+  font-family: var(--tdr-fontFamily-heading);
+  font-size: var(--tdr-fontSize-heading-h1);
+  font-weight: 600;
+  letter-spacing: normal;
+  line-height: var(--tdr-lineHeight-heading-h1);
+}
+
+/* @tdr-export layer: typography-utilities */
+
+.tdr-text-heading-h2 {
+  font-family: var(--tdr-fontFamily-heading);
+  font-size: var(--tdr-fontSize-heading-h2);
+  font-weight: 600;
+  letter-spacing: normal;
+  line-height: var(--tdr-lineHeight-heading-h2);
+}
+
+/* @tdr-export layer: typography-utilities */
+
+.tdr-text-heading-h3 {
+  font-family: var(--tdr-fontFamily-heading);
+  font-size: var(--tdr-fontSize-heading-h3);
+  font-weight: 600;
+  letter-spacing: normal;
+  line-height: var(--tdr-lineHeight-heading-h3);
+}
+
+/* @tdr-export layer: typography-utilities */
+
+.tdr-text-heading-h4 {
+  font-family: var(--tdr-fontFamily-heading);
+  font-size: var(--tdr-fontSize-heading-h4);
+  font-weight: 600;
+  letter-spacing: normal;
+  line-height: var(--tdr-lineHeight-heading-h4);
+}
+
+/* @tdr-export layer: typography-utilities */
+
+.tdr-text-heading-h5 {
+  font-family: var(--tdr-fontFamily-heading);
+  font-size: var(--tdr-fontSize-heading-h5);
+  font-weight: 600;
+  letter-spacing: normal;
+  line-height: var(--tdr-lineHeight-heading-h5);
+}
+
+/* @tdr-export layer: typography-utilities */
+
+.tdr-text-heading-h6 {
+  font-family: var(--tdr-fontFamily-heading);
+  font-size: var(--tdr-fontSize-heading-h6);
+  font-weight: 600;
+  letter-spacing: normal;
+  line-height: var(--tdr-lineHeight-heading-h6);
+}
+
+/* @tdr-export layer: typography-utilities */
+
+.tdr-text-text-base-medium {
+  font-family: var(--tdr-fontFamily-text);
+  font-size: var(--tdr-fontSize-text-base);
+  font-weight: 500;
+  letter-spacing: normal;
+  line-height: var(--tdr-lineHeight-text-base);
+}
+
+/* @tdr-export layer: typography-utilities */
+
+.tdr-text-text-base-medium-italic {
+  font-family: var(--tdr-fontFamily-text);
+  font-size: var(--tdr-fontSize-text-base);
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: normal;
+  line-height: var(--tdr-lineHeight-text-base);
+}
+
+/* @tdr-export layer: typography-utilities */
+
+.tdr-text-text-base-regular {
+  font-family: var(--tdr-fontFamily-text);
+  font-size: var(--tdr-fontSize-text-base);
+  font-weight: 400;
+  letter-spacing: normal;
+  line-height: var(--tdr-lineHeight-text-base);
+}
+
+/* @tdr-export layer: typography-utilities */
+
+.tdr-text-text-extrasmall-medium {
+  font-family: var(--tdr-fontFamily-text);
+  font-size: var(--tdr-fontSize-text-extraSmall);
+  font-weight: 500;
+  letter-spacing: normal;
+  line-height: var(--tdr-lineHeight-text-extraSmall);
+}
+
+/* @tdr-export layer: typography-utilities */
+
+.tdr-text-text-extrasmall-regular {
+  font-family: var(--tdr-fontFamily-text);
+  font-size: var(--tdr-fontSize-component-extraSmall);
+  font-weight: 400;
+  letter-spacing: normal;
+  line-height: var(--tdr-lineHeight-text-extraSmall);
+}
+
+/* @tdr-export layer: typography-utilities */
+
+.tdr-text-text-small-medium {
+  font-family: var(--tdr-fontFamily-text);
+  font-size: var(--tdr-fontSize-text-small);
+  font-weight: 500;
+  letter-spacing: normal;
+  line-height: var(--tdr-lineHeight-text-small);
+}
+
+/* @tdr-export layer: typography-utilities */
+
+.tdr-text-text-small-regular {
+  font-family: var(--tdr-fontFamily-text);
+  font-size: var(--tdr-fontSize-component-small);
+  font-weight: 400;
+  letter-spacing: normal;
+  line-height: var(--tdr-lineHeight-text-small);
+}

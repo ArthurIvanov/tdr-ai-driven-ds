@@ -1,0 +1,26 @@
+{
+  "name": "@tdr/utils",
+  "version": "0.0.0",
+  "description": "Shared utilities for the TDR design system",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "clean": "rm -rf dist",
+    "lint": "echo \"lint stub\""
+  },
+  "devDependencies": {
+    "@tdr/tsconfig": "workspace:*",
+    "typescript": "^5.7.2"
+  }
+}

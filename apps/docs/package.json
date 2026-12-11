@@ -1,0 +1,13 @@
+{
+  "name": "@tdr/docs",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Docs / Storybook app stub for the TDR design system",
+  "scripts": {
+    "dev": "echo \"Storybook/docs app — coming later\"",
+    "build": "echo \"docs build stub\"",
+    "typecheck": "echo \"docs typecheck stub\"",
+    "lint": "echo \"lint stub\"",
+    "clean": "echo \"clean stub\""
+  }
+}

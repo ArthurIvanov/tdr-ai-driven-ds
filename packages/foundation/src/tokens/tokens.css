@@ -1,0 +1,7 @@
+/**
+ * Primitive + semantic CSS custom properties.
+ * Source of truth: Figma variables. Values filled in later iterations.
+ */
+:root {
+  /* --tdr-color-*, --tdr-space-*, --tdr-font-*, … */
+}

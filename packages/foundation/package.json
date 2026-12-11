@@ -1,0 +1,35 @@
+{
+  "name": "@tdr/foundation",
+  "version": "0.0.0",
+  "description": "Design tokens and brand themes for the TDR design system",
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./tokens.css": "./src/tokens/tokens.css",
+    "./themes/*.css": "./src/themes/*.css"
+  },
+  "files": [
+    "dist",
+    "src/tokens",
+    "src/themes"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "clean": "rm -rf dist",
+    "lint": "echo \"lint stub\""
+  },
+  "dependencies": {
+    "@tdr/utils": "workspace:*"
+  },
+  "devDependencies": {
+    "@tdr/tsconfig": "workspace:*",
+    "typescript": "^5.7.2"
+  }
+}

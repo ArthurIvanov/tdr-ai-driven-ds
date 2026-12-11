@@ -1,0 +1,13 @@
+---
+description: Accessibility baseline for the design system (WCAG 2.2 AA)
+alwaysApply: true
+---
+
+# Accessibility
+
+- Target **WCAG 2.2 AA** for interactive components.
+- Prefer native semantics; ARIA only when needed (APG patterns).
+- Full keyboard support and visible focus; do not remove outlines without a replacement.
+- Contrast via foundation tokens — do not hard-code colors that break themes.
+- Icons: decorative → `aria-hidden`; meaningful → accessible name.
+- Escalate complex widgets to **Accessibility Specialist**; implementation with **DS Engineer**.
